@@ -2,7 +2,7 @@
 
 **Full-stack Developer** · Ho Chi Minh City, Vietnam
 
-I build web applications and teach Python, web development and computer science.
+I build web applications, from front-end to back-end and deployment.
 
 - Fresher Web Developer in Ho Chi Minh City
 - Python, Web & Computer Science Instructor at **MindX Technology School**
@@ -16,7 +16,6 @@ I build web applications and teach Python, web development and computer science.
 | **Web applications** | Front-end with Next.js, TypeScript and Tailwind CSS, back-end with PHP and MySQL |
 | **Business websites** | Building and upgrading company websites, including WordPress |
 | **Deployment** | VPS setup and maintenance with aaPanel and PM2 |
-| **Teaching** | Python, web development and computer science courses |
 
 ---
 
