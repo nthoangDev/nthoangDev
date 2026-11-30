@@ -4,6 +4,7 @@
 
 I build web applications and teach Python, web development and computer science.
 
+- Fresher Web Developer in Ho Chi Minh City
 - Python, Web & Computer Science Instructor at **MindX Technology School**
 
 ---
