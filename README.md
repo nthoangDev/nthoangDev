@@ -4,7 +4,6 @@
 
 I build web applications and teach Python, web development and computer science.
 
-- Fresher Developer at **An Nhien Hong Phat Technology JSC**
 - Python, Web & Computer Science Instructor at **MindX Technology School**
 
 ---
