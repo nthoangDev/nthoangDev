@@ -96,4 +96,13 @@ OOP design · Database design · SEO for custom-coded websites
 
 ---
 
-Find me on GitHub: [@nthoangDev](https://github.com/nthoangDev)
+## Contact
+
+- **GitHub:** [github.com/nthoangDev](https://github.com/nthoangDev)
+- **Location:** Ho Chi Minh City, Vietnam
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nthoangDev&label=Profile%20Views&color=8A2BE2&style=flat" alt="Profile Views">
+</p>
