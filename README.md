@@ -1,6 +1,6 @@
 # Hi, I'm Thanh Hoang
 
-**Full-stack Developer & Computer Science Instructor** · Ho Chi Minh City, Vietnam
+**Full-stack Developer** · Ho Chi Minh City, Vietnam
 
 I build web applications and teach Python, web development and computer science.
 
