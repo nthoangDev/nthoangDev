@@ -98,6 +98,7 @@ OOP design · Database design · SEO for custom-coded websites
 
 ## Contact
 
+- **Email:** [nthoang0708@gmail.com](mailto:nthoang0708@gmail.com)
 - **GitHub:** [github.com/nthoangDev](https://github.com/nthoangDev)
 - **Location:** Ho Chi Minh City, Vietnam
 
